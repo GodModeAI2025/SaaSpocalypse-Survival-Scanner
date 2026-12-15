@@ -110,4 +110,4 @@ Eine Live-Demo des Scanners (mit GitHub als Beispiel-Analyse) findest du in der 
 
 ## Lizenz
 
-MIT — Nutze den Skill wie du möchtest. Vergiss nicht: Es ist Unterhaltung mit analytischem Kern.
+Privates Forschungs- und Schulungsprojekt. Der Skill steht unter der [MIT-Lizenz](LICENSE) und dient der Unterhaltung.
